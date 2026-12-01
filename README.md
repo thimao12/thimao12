@@ -48,6 +48,4 @@ Built for real businesses; the repositories are private.
 
 <img src="assets/taskbar.svg" width="100%" alt="Stack: TypeScript, JavaScript, Python, Dart, Next.js, React, Vue.js, Tailwind CSS, NestJS, Node.js, Prisma, PostgreSQL, Socket.io, Flutter, Docker, Git, Claude Code, Codex." />
 
----
-
-Xin chào! Mình là sinh viên, đang tìm vị trí Full-stack Developer (Intern / Fresher). Liên hệ mình qua <a href="mailto:trungthi.le.thi@gmail.com">trungthi.le.thi@gmail.com</a>.
+<a href="mailto:trungthi.le.thi@gmail.com"><img src="assets/loi-chao.svg" width="100%" lang="vi" alt="Xin chào! Mình là sinh viên, đang tìm vị trí Full-stack Developer (Intern / Fresher). Liên hệ mình qua trungthi.le.thi@gmail.com." /></a>
