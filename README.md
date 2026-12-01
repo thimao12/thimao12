@@ -1,44 +1,42 @@
-<h1 align="center">Hi, I'm Trung Thi 👋</h1>
-<p align="center"><b>Full-stack Developer</b> · TypeScript · Next.js · NestJS · PostgreSQL · AI tooling</p>
-<p align="center">
-  <a href="mailto:trungthi.le.thi@gmail.com"><img src="https://img.shields.io/badge/Email-trungthi.le.thi@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
+<!--
+THESIS: The profile is a Swiss International Style poster, not a badge wall: the name set huge on a grid, facts set like a concert program. Refuses the dark terminal + typing banner + stats-card default.
+OWN-WORLD: Signal red #E4202A field, black #000 and white type, Archivo (grotesque) 900/800/700/500 embedded, flush-left, 3px black rules, 12-col grid, stepped red test-strip for the stack. No emoji, no badges, no rounded cards.
+STORY: A recruiter sees the name and role in one glance, reads Build / Ship / Automate, sees two linked public projects plus private client work, and emails.
+FIRST VIEWPORT: Red 1200x630 poster: a 3px black grid rule draws across the top once; TRUNG full measure in black, THI in white below; beside THI the role on its cap-top, a rule, and Build / Ship / Automate ending on its baseline; black bottom bar with the email and "Open to Intern / Fresher roles". Poster links to mailto; an email link sits under it.
+FORM: Swiss Grid Poster, assigned #3 of 7; seed b166e4b5. Raises: test-strip stack (darkroom); strict shared baselines (orizuru discipline, without section numbers).
+FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, and DESIGN.md
+-->
+
+<a href="mailto:trungthi.le.thi@gmail.com"><img src="assets/poster.svg" width="100%" alt="Trung Thi, Full-stack Developer. Build: web apps end to end with Next.js, NestJS and PostgreSQL. Ship: ERP, CRM and e-commerce systems for businesses. Automate: AI agents that code and review each other's work. Open to Intern / Fresher roles." /></a>
+
+**Email me: [trungthi.le.thi@gmail.com](mailto:trungthi.le.thi@gmail.com)**
+
+I'm a student developer who already ships real software: business systems used day to day, built end to end from the database schema to the UI and deployed with Docker. Lately I build tools that make AI coding agents work together.
+
+## Selected work
+
+### [AI Duo](https://github.com/thimao12/AI_Duo)
+
+Claude Code, Codex and Antigravity working as one team. A router picks the cheapest capable model for each role, then the agents either debate a plan or pair-program: one writes the change, the other reads the diff, runs the tests, and approves it or sends it back. Web app and CLI, resumable sessions, and repo locks that hold across processes.
+<br>_TypeScript · Node.js · React_
+
+### [FulfillOps](https://github.com/thimao12/Ex3)
+
+Order operations for multi-channel sellers: batch picking, packing optimization and shipping-fee comparison.
+<br>_Next.js · NestJS · Prisma · PostgreSQL · repo: Ex3_
+
+### Client work
+
+Built for real businesses; the repositories are private.
+
+- ERP and CRM systems for businesses
+- Staff and location management with realtime updates (Socket.io)
+- E-commerce storefront and admin
+
+## Stack
+
+<img src="assets/stack.svg" width="100%" alt="Languages: TypeScript, JavaScript, Python, Dart. Frontend: Next.js, React, Vue.js, Tailwind CSS. Backend: NestJS, Node.js, Prisma, PostgreSQL, Socket.io. Mobile: Flutter. Tooling: Docker, Git, Claude Code, Codex." />
 
 ---
 
-### 🧑‍💻 About me
-
-- I build full-stack web apps end to end: **Next.js / React** frontends, **NestJS / Node** APIs, **Prisma + PostgreSQL**, shipped with **Docker**.
-- I've delivered production systems for real businesses: ERP/CRM, staff & location management, e-commerce, and realtime dashboards (Socket.io).
-- I like automating developer work with AI: I built a tool that makes **Claude Code, Codex and Antigravity** plan, code and review each other's work.
-- Also comfortable with **Flutter/Dart** for mobile and **Python** for automation.
-
-### 🛠 Tech stack
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-<br>
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Vue](https://img.shields.io/badge/Vue.js-35495E?style=flat-square&logo=vuedotjs&logoColor=4FC08D)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-<br>
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socketdotio&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-
-### 🚀 Featured projects
-
-| Project | What it does | Stack |
-|---|---|---|
-| [**AI Duo**](https://github.com/thimao12/AI_Duo) | Local web app + CLI where Claude Code, Codex and Antigravity work as a team: a router picks the cheapest capable model per role, then the agents debate or pair-program (coder ↔ reviewer loop) until the change is approved. Cross-process repo locks, resumable sessions. | TypeScript, Node, React |
-| [**FulfillOps**](https://github.com/thimao12/Ex3) | Multi-channel order operations MVP: batch picking, packing optimization and shipping-fee comparison. | Next.js, NestJS, Prisma, PostgreSQL |
-
-
-<p align="center"><i>Open to Full-stack Developer opportunities. Feel free to reach out!</i></p>
+Xin chào! Mình là sinh viên, đang tìm vị trí Full-stack Developer (Intern / Fresher). Liên hệ mình qua <a href="mailto:trungthi.le.thi@gmail.com">trungthi.le.thi@gmail.com</a>.
