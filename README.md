@@ -2,14 +2,14 @@
 THESIS: The profile is a Swiss International Style poster, not a badge wall: the name set huge on a grid, facts set like a concert program. Refuses the dark terminal + typing banner + stats-card default.
 OWN-WORLD: Signal red #E4202A field, black #000 and white type, Archivo (grotesque) 900/800/700/500 embedded, flush-left, 3px black rules, 12-col grid, stepped red test-strip for the stack. No emoji, no badges, no rounded cards.
 STORY: A recruiter sees the name and role in one glance, reads Build / Ship / Automate, sees two linked public projects plus private client work, and emails.
-FIRST VIEWPORT: Red 1200x630 poster: a 3px black grid rule draws across the top once; TRUNG full measure in black, THI in white below; beside THI the role on its cap-top, a rule, and Build / Ship / Automate ending on its baseline; black bottom bar with the email and "Open to Intern / Fresher roles". Poster links to mailto; an email link sits under it.
+FIRST VIEWPORT: Red 1200x630 poster, set once on load (~1.5s): the 3px rule draws, TRUNG and THI rise letter by letter out of their baselines, the bar slides up, the program eases in; TRUNG full measure in black, THI in white below; beside THI the role on its cap-top, a rule, and Build / Ship / Automate ending on its baseline; black bottom bar with the email and "Open to Intern / Fresher roles". Poster links to mailto; an email link sits under it.
 FORM: Swiss Grid Poster, assigned #3 of 7; seed b166e4b5. Raises: test-strip stack (darkroom); strict shared baselines (orizuru discipline, without section numbers).
 FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, and DESIGN.md
 -->
 
 <a href="mailto:trungthi.le.thi@gmail.com"><img src="assets/poster.svg" width="100%" alt="Trung Thi, Full-stack Developer. Build: web apps end to end with Next.js, NestJS and PostgreSQL. Ship: ERP, CRM and e-commerce systems for businesses. Automate: AI agents that code and review each other's work. Open to Intern / Fresher roles." /></a>
 
-**Email me: [trungthi.le.thi@gmail.com](mailto:trungthi.le.thi@gmail.com)**
+**Email me: [trungthi.le.thi@gmail.com](mailto:trungthi.le.thi@gmail.com)** · **Portfolio: [thimao12.github.io](https://thimao12.github.io)**
 
 I'm a student developer who already ships real software: business systems used day to day, built end to end from the database schema to the UI and deployed with Docker. Lately I build tools that make AI coding agents work together.
 
