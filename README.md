@@ -40,11 +40,5 @@
 | [**AI Duo**](https://github.com/thimao12/AI_Duo) | Local web app + CLI where Claude Code, Codex and Antigravity work as a team: a router picks the cheapest capable model per role, then the agents debate or pair-program (coder ↔ reviewer loop) until the change is approved. Cross-process repo locks, resumable sessions. | TypeScript, Node, React |
 | [**FulfillOps**](https://github.com/thimao12/Ex3) | Multi-channel order operations MVP: batch picking, packing optimization and shipping-fee comparison. | Next.js, NestJS, Prisma, PostgreSQL |
 
-### 📊 GitHub stats
-
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=thimao12&show_icons=true&count_private=true&hide_border=true&theme=default" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thimao12&layout=compact&hide_border=true&langs_count=6" alt="Top languages" />
-</p>
 
 <p align="center"><i>Open to Full-stack Developer opportunities. Feel free to reach out!</i></p>
